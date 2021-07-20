@@ -1,0 +1,1 @@
+ Sejam todos bem vindos para os projetos de tecnologias ativas aplicadas a comunicação social globalizado. O advento da internet, possibilitou a democratização do saber e do conhecimento,  integrando todas as nações, por meio de suas culturas e civilizações milenares e contemporâneas. 
